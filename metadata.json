@@ -1,0 +1,6 @@
+{
+  "name": "شبكتي 4G",
+  "description": "تطبيق عربي خفيف لمتابعة قوة إشارة 4G الحقيقية، مقارنة الغرف، معرفة سبب ضعف الشبكة، وتذكير الرجوع إلى LTE/WCDMA بدون إعلانات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

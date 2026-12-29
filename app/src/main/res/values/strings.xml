@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">شبكتي 4G</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_places">الأماكن</string>
+    <string name="nav_cause">السبب</string>
+    <string name="nav_guide">التعليمات</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">قراءة حقيقية لإشارة شبكتك</string>
+    <string name="sim_picker_title">اختر الشريحة</string>
+    <string name="sim_slot_label">الشريحة %1$d</string>
+    <string name="sim_default_label">الشريحة النشطة</string>
+    <string name="btn_lock_4g">تثبيت 4G فقط</string>
+    <string name="btn_lock_4g_note">يفتح شاشة «معلومات الهاتف» المخفية لتختار LTE only بنفسك — لا يغيّر الشبكة تلقائياً</string>
+    <string name="btn_find_signal">دوّرلي على أقوى إشارة</string>
+    <string name="btn_stop_finder">إيقاف البحث</string>
+    <string name="finder_active_hint">تحرّك ببطء في المكان: كلما قويت الإشارة زادت سرعة الاهتزاز</string>
+    <string name="finder_peak_label">أقوى قراءة في الجلسة</string>
+    <string name="finder_no_vibrator">جهازك لا يدعم الاهتزاز أو تم تعطيله — تابع القراءة بالأرقام</string>
+
+    <!-- Call Reminder -->
+    <string name="call_reminder_title">ننتظر مكالمة؟</string>
+    <string name="call_reminder_desc">إذا ثبّتّ LTE only فقد لا تصلك المكالمات على الشبكات التي لا تدعم VoLTE. ذكّرني بعد ساعة بالرجوع إلى LTE/WCDMA.</string>
+    <string name="call_reminder_btn">ذكّرني بعد ساعة</string>
+    <string name="call_reminder_cancel">إلغاء التذكير</string>
+    <string name="call_reminder_scheduled">سيصلك تذكير عند %1$s للرجوع إلى LTE/WCDMA</string>
+    <string name="reminder_channel_name">تذكير المكالمات</string>
+    <string name="reminder_channel_desc">إشعار لتذكيرك بالرجوع إلى وضع LTE/WCDMA لاستقبال المكالمات</string>
+    <string name="reminder_notification_title">حان وقت الرجوع إلى LTE/WCDMA</string>
+    <string name="reminder_notification_body">مرّت ساعة على تفعيل التذكير. افتح التعليمات للرجوع إلى وضع الشبكة المناسب لاستقبال المكالمات.</string>
+
+    <!-- Places -->
+    <string name="places_title">أماكن الإشارة</string>
+    <string name="places_subtitle">قس الإشارة الحقيقية في كل غرفة ثم رتّبها تلقائياً من الأقوى إلى الأضعف</string>
+    <string name="places_measure_btn">قياس غرفة جديدة</string>
+    <string name="places_empty_title">لا توجد غرف مقاسة بعد</string>
+    <string name="places_empty_desc">اضغط على «قياس غرفة جديدة» في كل غرفة لتعرف فعلياً أي مكان يمنحك أقوى إشارة.</string>
+    <string name="places_best_badge">الأقوى</string>
+    <string name="places_remeasure">إعادة القياس</string>
+    <string name="places_delete">حذف</string>
+    <string name="places_room_name_label">اسم الغرفة أو المكان</string>
+    <string name="places_save">حفظ القياس</string>
+    <string name="places_cancel">إلغاء</string>
+
+    <!-- Cause -->
+    <string name="cause_title">ليش النت ضعيف؟</string>
+    <string name="cause_subtitle">تحليل مبني فقط على قراءات حقيقية من جهازك</string>
+    <string name="cause_action_title">خطوة للحل</string>
+    <string name="cause_chart_title">الإشارة حسب الوقت</string>
+    <string name="cause_chart_empty">يلزم قراءتان حقيقيتان على الأقل لرسم تغيّر الإشارة. اضغط «سجّل قراءة الآن» أو أبقِ التطبيق مفتوحاً لبضع دقائق.</string>
+    <string name="cause_record_now">سجّل قراءة الآن</string>
+    <string name="cause_clear_history">مسح السجل</string>
+
+    <!-- Instructions -->
+    <string name="guide_title">تعليمات التثبيت</string>
+    <string name="guide_subtitle">دليل واضح للوصول إلى شاشة معلومات الهاتف واختيار الوضع المناسب</string>
+    <string name="guide_dial_code_label">الرمز السري لفتح معلومات الهاتف</string>
+    <string name="guide_copy_code">نسخ الرمز</string>
+    <string name="guide_code_copied">تم نسخ *#*#4636#*#* إلى الحافظة</string>
+    <string name="guide_open_dialer">فتح لوحة الاتصال</string>
+    <string name="guide_open_direct">محاولة الفتح المباشر</string>
+    <string name="guide_direct_failed">الشركة المصنّعة لهذا الهاتف تمنع الفتح المباشر. افتح لوحة الاتصال واكتب الرمز *#*#4636#*#* يدوياً.</string>
+    <string name="guide_steps_title">خطوات اختيار LTE only</string>
+    <string name="guide_options_title">شرح خيارات الشبكة</string>
+    <string name="guide_privacy_title">الخصوصية والأمان</string>
+    <string name="guide_privacy_body">هذا التطبيق يعمل بالكامل على جهازك بدون إعلانات، وبدون فحص سرعة، وبدون أي صلاحية إنترنت. لا يجمع IMEI ولا IMSI ولا رقم الهاتف، وتطلب الصلاحيات فقط عند الحاجة لقراءة الإشارة أو إرسال التذكير.</string>
+
+    <!-- Permissions -->
+    <string name="perm_location_title">إذن الموقع مطلوب لقراءة الخلية</string>
+    <string name="perm_location_desc">يشترط نظام أندرويد 10+ إذن الموقع لقراءة بيانات البرج وقوة الإشارة الحقيقية (RSRP / RSRQ / SNR). التطبيق لا يخزّن ولا يرسل موقعك أبداً.</string>
+    <string name="perm_phone_title">إذن حالة الهاتف للشرائح</string>
+    <string name="perm_phone_desc">مطلوب فقط لعرض الشرائح المتاحة ونوع الشبكة الفعلي بدون الوصول إلى رقم الهاتف أو IMEI أو IMSI.</string>
+    <string name="perm_grant_btn">منح الإذن</string>
+    <string name="no_real_reading">لا تتوفر قراءة حقيقية الآن</string>
+    <string name="cd_signal_bars">مؤشر قوة الإشارة</string>
+</resources>
